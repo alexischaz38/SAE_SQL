@@ -1,0 +1,501 @@
+numCommande;nomClient;numTelClient;mailClient;adresseClient;codePostalClient;villeClient;dateCommande;datePaiement;dateRealisation;nomDestinataire;numTelDestinataire;adresseDestinataire;codePostalDestinataire;villeDestinataire;dateLivraisonEffective
+1;Mathieu;"0729520448";mathieu@yahoo.com;4, Boulevard du Maréchal Pétain;69730;Genay;01/12/2020;02/12/2020;03/12/2020;Mathieu;"0729520448";4, Boulevard du Maréchal Pétain;69730;Genay;08/12/2020
+2;Mottet;"0672745223";mottet@yahoo.com;41, Avenue du Maréchal Foch;69006;Lyon 6eme;01/12/2020;03/12/2020;04/12/2020;;"";;;;
+3;Courtois;"0794777965";courtois@outlook.com;36, Boulevard des Pyrénées;69200;Vénissieux;02/12/2020;09/12/2020;21/12/2020;Bois;"0729172337";13, Rue de la Commune;69260;Charbonnières-les-Bains;22/12/2020
+4;Benoit;"0732532085";benoit@orange.fr;14, Rue Jean Jaurès;69200;Vénissieux;02/12/2020;15/12/2020;22/12/2020;Montel;"0624769746";37, Rue des Tilleuls;69800;Saint-Priest;22/12/2020
+5;Barbot;"0693879448";barbot@protonmail.com;11, Avenue de Paris;69500;Bron;04/12/2020;08/12/2020;10/12/2020;;"";;;;
+6;Bois;"0729172337";bois@orange.fr;13, Rue de la Commune;69260;Charbonnières-les-Bains;10/12/2020;24/12/2020;28/12/2020;Michel;"0622833179";27, Rue des Écoles;69410;Champagne-au-Mont-d'Or;31/12/2020
+7;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;11/12/2020;15/12/2020;22/12/2020;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;28/12/2020
+8;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;11/12/2020;22/12/2020;07/01/2021;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;08/01/2021
+9;Mallet;"0764950337";mallet@outlook.com;5, Rue du Château;69006;Lyon 6eme;11/12/2020;23/12/2020;29/12/2020;Rochet;"0669381286";13, Boulevard du Maréchal Pétain;69390;Vernaison;30/12/2020
+10;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;14/12/2020;22/12/2020;30/12/2020;;"";;;;
+11;Gauthier;"0696977450";gauthier@protonmail.com;48, Rue des Lilas;69007;Lyon 7eme;15/12/2020;15/12/2020;18/12/2020;;"";;;;
+12;Rogers;"0642236192";rogers@orange.fr;27, Boulevard des Poilus;69380;Lissieu;15/12/2020;17/12/2020;21/12/2020;;"";;;;
+13;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;15/12/2020;29/12/2020;04/01/2021;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;07/01/2021
+14;Boutique Fabrique de Rêves;"0648624826";fabrique_de_rêves@bbox.fr;48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;15/12/2020;29/12/2020;08/01/2021;Boutique Fabrique de Rêves;"0648624826";48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;12/01/2021
+15;Gros;"0730578978";gros@icloud.com;28, Rue des Agriculteurs;69110;Sainte-Foy-lès-Lyon;16/12/2020;29/12/2020;13/01/2021;Lefevre;"0749019326";42, Rue de la Justice;69120;Vaulx-en-Velin;13/01/2021
+16;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;17/12/2020;30/12/2020;11/01/2021;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;12/01/2021
+17;Mercier;"0779581408";mercier@yahoo.com;42, Boulevard du Maréchal Juin;69160;Tassin-la-Demi-Lune;18/12/2020;21/12/2020;28/12/2020;Mercier;"0779581408";42, Boulevard du Maréchal Juin;69160;Tassin-la-Demi-Lune;31/12/2020
+18;Guitton;"0788433940";guitton@hotmail.com;29, Rue des Alouettes;69960;Corbas;18/12/2020;31/12/2020;08/01/2021;Laurent;"0795980616";20, Rue des Bois;69130;Écully;12/01/2021
+19;Benoît;"0641640798";benoît@bbox.fr;19, Rue du Château;69140;Rillieux-la-Pape;18/12/2020;31/12/2020;15/01/2021;Leblanc;"0711308496";30, Rue des Canards;69004;Lyon 4eme;20/01/2021
+20;Restaurant Jardin des Délices;"0716141429";jardin_des_délices@hotmail.com;45, Avenue du Président Kennedy;69003;Lyon 3eme;21/12/2020;29/12/2020;06/01/2021;;"";;;;
+21;Restaurant Oasis Gourmande;"0747796941";oasis_gourmande@protonmail.com;46, Rue des Acacias;69130;Écully;21/12/2020;04/01/2021;08/01/2021;;"";;;;
+22;Barbot;"0693879448";barbot@protonmail.com;11, Avenue de Paris;69500;Bron;21/12/2020;05/01/2021;06/01/2021;Guillemette;"0650129632";1, Rue des Cigognes;69410;Champagne-au-Mont-d'Or;07/01/2021
+23;Benoît;"0641640798";benoît@bbox.fr;19, Rue du Château;69140;Rillieux-la-Pape;21/12/2020;05/01/2021;08/01/2021;Thomas;"0771670823";26, Rue Saint-Marcel;69250;Neuville-sur-Saône;11/01/2021
+24;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;22/12/2020;04/01/2021;08/01/2021;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;11/01/2021
+25;Boutin;"0641072522";boutin@orange.fr;24, Rue des Déportés;69190;Saint-Fons;22/12/2020;04/01/2021;18/01/2021;Boutin;"0641072522";24, Rue des Déportés;69190;Saint-Fons;18/01/2021
+26;Dehousse;"0691450450";dehousse@orange.fr;14, Rue Victor Hugo;69009;Lyon 9eme;23/12/2020;06/01/2021;08/01/2021;Dehousse;"0691450450";14, Rue Victor Hugo;69009;Lyon 9eme;13/01/2021
+27;Chauvin;"0730466148";chauvin@yahoo.com;38, Boulevard du Maréchal Juin;69009;Lyon 9eme;28/12/2020;30/12/2020;13/01/2021;Bois;"0729172337";13, Rue de la Commune;69260;Charbonnières-les-Bains;18/01/2021
+28;Breton;"0681031092";breton@protonmail.com;31, Boulevard de la Somme;69001;Lyon 1er;28/12/2020;04/01/2021;11/01/2021;Breton;"0681031092";31, Boulevard de la Somme;69001;Lyon 1er;12/01/2021
+29;Hernandez;"0630992042";hernandez@protonmail.com;38, Rue des Martyrs;69450;Saint-Cyr-au-Mont-d'Or;28/12/2020;12/01/2021;26/01/2021;Chauvin;"0730466148";38, Boulevard du Maréchal Juin;69009;Lyon 9eme;27/01/2021
+30;Restaurant Table Enchantée;"0720276574";table_enchantée@outlook.com;2, Avenue du Général Leclerc;69410;Champagne-au-Mont-d'Or;29/12/2020;31/12/2020;13/01/2021;;"";;;;
+31;Clerc;"0625973429";clerc@free.fr;17, Avenue de Clermont;69160;Tassin-la-Demi-Lune;29/12/2020;06/01/2021;12/01/2021;Garnier;"0790892437";11, Boulevard des Ardennes;69360;Solaize;13/01/2021
+32;Restaurant Cuisine Ancienne;"0674460059";cuisine_ancienne@protonmail.com;49, Rue du Soleil;69800;Saint-Priest;29/12/2020;08/01/2021;11/01/2021;;"";;;;
+33;Aubry;"0755210517";aubry@orange.fr;28, Avenue de Saxe;69320;Feyzin;29/12/2020;08/01/2021;22/01/2021;Aubry;"0755210517";28, Avenue de Saxe;69320;Feyzin;26/01/2021
+34;Thomas;"0771670823";thomas@bbox.fr;26, Rue Saint-Marcel;69250;Neuville-sur-Saône;30/12/2020;08/01/2021;13/01/2021;Thomas;"0771670823";26, Rue Saint-Marcel;69250;Neuville-sur-Saône;18/01/2021
+35;Rousseau;"0662474575";rousseau@yahoo.com;43, Avenue de Rennes;69003;Lyon 3eme;04/01/2021;04/01/2021;12/01/2021;Clerc;"0625973429";17, Avenue de Clermont;69160;Tassin-la-Demi-Lune;15/01/2021
+36;Gagnon;"0732683300";gagnon@outlook.com;27, Rue Saint-Joseph;69004;Lyon 4eme;05/01/2021;06/01/2021;15/01/2021;Gagnon;"0732683300";27, Rue Saint-Joseph;69004;Lyon 4eme;15/01/2021
+37;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;05/01/2021;12/01/2021;25/01/2021;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;27/01/2021
+38;Richard;"0635337022";richard@orange.fr;4, Rue des Agriculteurs;69260;Charbonnières-les-Bains;05/01/2021;18/01/2021;19/01/2021;Vasseur;"0639070158";27, Boulevard du Maréchal Pétain;69380;Lissieu;20/01/2021
+39;Thibault;"0736092438";thibault@protonmail.com;28, Boulevard des Déportés;69260;Charbonnières-les-Bains;06/01/2021;18/01/2021;25/01/2021;Brochet;"0768399605";18, Avenue de Wagram;69680;Chassieu;25/01/2021
+40;Debord;"0724559153";debord@gmail.com;20, Rue des Colibris;69120;Vaulx-en-Velin;07/01/2021;08/01/2021;14/01/2021;;"";;;;
+41;Deleuze;"0637130330";deleuze@icloud.com;47, Avenue de la Division Leclerc;69280;Marcy-l'Étoile;07/01/2021;13/01/2021;26/01/2021;Deleuze;"0637130330";47, Avenue de la Division Leclerc;69280;Marcy-l'Étoile;26/01/2021
+42;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;08/01/2021;12/01/2021;14/01/2021;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;19/01/2021
+43;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;08/01/2021;19/01/2021;21/01/2021;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;22/01/2021
+44;Clerc;"0625973429";clerc@free.fr;17, Avenue de Clermont;69160;Tassin-la-Demi-Lune;11/01/2021;11/01/2021;14/01/2021;Renaud;"0658743912";33, Boulevard du Général de Gaulle;69310;Oullins-Pierre-Bénite;19/01/2021
+45;Bouvier;"0673496436";bouvier@gmail.com;31, Rue Saint-Martin;69330;Meyzieu;11/01/2021;15/01/2021;19/01/2021;Bouvier;"0673496436";31, Rue Saint-Martin;69330;Meyzieu;19/01/2021
+46;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;12/01/2021;21/01/2021;28/01/2021;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;28/01/2021
+47;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;13/01/2021;27/01/2021;29/01/2021;;"";;;;
+48;Hernandez;"0630992042";hernandez@protonmail.com;38, Rue des Martyrs;69450;Saint-Cyr-au-Mont-d'Or;14/01/2021;14/01/2021;15/01/2021;Hernandez;"0630992042";38, Rue des Martyrs;69450;Saint-Cyr-au-Mont-d'Or;18/01/2021
+49;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;15/01/2021;18/01/2021;26/01/2021;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;28/01/2021
+50;Henry;"0688084294";henry@bbox.fr;37, Boulevard de Verdun;69660;Collonges-au-Mont-d'Or;15/01/2021;19/01/2021;29/01/2021;Lemoine;"0715303722";16, Rue de la Solidarité;69500;Bron;29/01/2021
+51;Hernandez;"0630992042";hernandez@protonmail.com;38, Rue des Martyrs;69450;Saint-Cyr-au-Mont-d'Or;15/01/2021;19/01/2021;29/01/2021;Rogers;"0642236192";27, Boulevard des Poilus;69380;Lissieu;29/01/2021
+52;Brun;"0612871619";brun@gmail.com;28, Rue des Artisans;69760;Limonest;15/01/2021;22/01/2021;29/01/2021;Brun;"0612871619";28, Rue des Artisans;69760;Limonest;29/01/2021
+53;Bois;"0729172337";bois@orange.fr;13, Rue de la Commune;69260;Charbonnières-les-Bains;15/01/2021;25/01/2021;29/01/2021;Bois;"0729172337";13, Rue de la Commune;69260;Charbonnières-les-Bains;29/01/2021
+54;Petit;"0688609527";petit@protonmail.com;19, Rue des Nuages;69680;Chassieu;18/01/2021;22/01/2021;29/01/2021;Picard;"0735607975";30, Rue de la Liberté;69380;Lissieu;29/01/2021
+55;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;19/01/2021;20/01/2021;22/01/2021;;"";;;;
+56;Brochet;"0768399605";brochet@sfr.fr;18, Avenue de Wagram;69680;Chassieu;19/01/2021;21/01/2021;25/01/2021;Brochet;"0768399605";18, Avenue de Wagram;69680;Chassieu;26/01/2021
+57;Mottet;"0672745223";mottet@yahoo.com;41, Avenue du Maréchal Foch;69006;Lyon 6eme;19/01/2021;27/01/2021;29/01/2021;Mottet;"0672745223";41, Avenue du Maréchal Foch;69006;Lyon 6eme;29/01/2021
+58;Boulanger;"0722016906";boulanger@gmail.com;10, Rue Saint-Nicolas;69290;Craponne;21/01/2021;21/01/2021;22/01/2021;Boulanger;"0722016906";10, Rue Saint-Nicolas;69290;Craponne;26/01/2021
+59;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;21/01/2021;21/01/2021;29/01/2021;Boutique Coin Précieux;"0785431549";3, Rue des Tilleuls;69200;Vénissieux;29/01/2021
+60;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;25/01/2021;28/01/2021;29/01/2021;;"";;;;
+61;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;25/01/2021;28/01/2021;29/01/2021;;"";;;;
+62;Michaud;"0636732048";michaud@yahoo.com;47, Avenue de Wagram;69780;Mions;25/01/2021;28/01/2021;29/01/2021;Michaud;"0636732048";47, Avenue de Wagram;69780;Mions;29/01/2021
+63;Tanguy;"0636010054";tanguy@bbox.fr;47, Rue des Étoiles;69680;Chassieu;25/01/2021;28/01/2021;29/01/2021;Olivier;"0652790453";27, Rue Sainte-Catherine;69570;Dardilly;29/01/2021
+64;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;26/01/2021;28/01/2021;29/01/2021;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;29/01/2021
+65;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;01/10/2021;06/10/2021;20/10/2021;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;20/10/2021
+66;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;01/10/2021;15/10/2021;28/10/2021;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;02/11/2021
+67;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;04/10/2021;04/10/2021;14/10/2021;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;19/10/2021
+68;Menet;"0658312903";menet@hotmail.com;21, Boulevard Victor Hugo;69001;Lyon 1er;04/10/2021;06/10/2021;14/10/2021;Menet;"0658312903";21, Boulevard Victor Hugo;69001;Lyon 1er;14/10/2021
+69;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;05/10/2021;06/10/2021;12/10/2021;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;12/10/2021
+70;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;05/10/2021;07/10/2021;12/10/2021;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;12/10/2021
+71;Restaurant Comptoir du Terroir;"0616248133";comptoir_du_terroir@orange.fr;33, Rue Saint-François;69700;Givors;05/10/2021;08/10/2021;15/10/2021;;"";;;;
+72;Charron;"0772051520";charron@sfr.fr;11, Rue Sainte-Catherine;69008;Lyon 8eme;05/10/2021;08/10/2021;22/10/2021;Gros;"0730578978";28, Rue des Agriculteurs;69110;Sainte-Foy-lès-Lyon;22/10/2021
+73;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;06/10/2021;06/10/2021;07/10/2021;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;11/10/2021
+74;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;06/10/2021;06/10/2021;18/10/2021;;"";;;;
+75;Durand;"0796145775";durand@free.fr;37, Rue Saint-Denis;69160;Tassin-la-Demi-Lune;06/10/2021;12/10/2021;13/10/2021;Dupuis;"0639509781";25, Avenue des Champs-Élysées;69320;Feyzin;13/10/2021
+76;Gros;"0730578978";gros@icloud.com;28, Rue des Agriculteurs;69110;Sainte-Foy-lès-Lyon;07/10/2021;15/10/2021;21/10/2021;Gros;"0730578978";28, Rue des Agriculteurs;69110;Sainte-Foy-lès-Lyon;26/10/2021
+77;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;07/10/2021;15/10/2021;22/10/2021;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;26/10/2021
+78;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;07/10/2021;18/10/2021;27/10/2021;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;29/10/2021
+79;Restaurant Jardin des Délices;"0716141429";jardin_des_délices@hotmail.com;45, Avenue du Président Kennedy;69003;Lyon 3eme;08/10/2021;11/10/2021;13/10/2021;;"";;;;
+80;Guilbert;"0619409883";guilbert@hotmail.com;14, Rue de la Lune;69190;Saint-Fons;08/10/2021;18/10/2021;21/10/2021;Guilbert;"0619409883";14, Rue de la Lune;69190;Saint-Fons;25/10/2021
+81;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;08/10/2021;22/10/2021;03/11/2021;;"";;;;
+82;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;11/10/2021;13/10/2021;25/10/2021;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;28/10/2021
+83;Durand;"0796145775";durand@free.fr;37, Rue Saint-Denis;69160;Tassin-la-Demi-Lune;11/10/2021;15/10/2021;19/10/2021;Durand;"0796145775";37, Rue Saint-Denis;69160;Tassin-la-Demi-Lune;19/10/2021
+84;Debord;"0724559153";debord@gmail.com;20, Rue des Colibris;69120;Vaulx-en-Velin;11/10/2021;15/10/2021;26/10/2021;;"";;;;
+85;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;11/10/2021;15/10/2021;29/10/2021;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;03/11/2021
+86;Boutique Fabrique de Rêves;"0648624826";fabrique_de_rêves@bbox.fr;48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;11/10/2021;19/10/2021;25/10/2021;Boutique Fabrique de Rêves;"0648624826";48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;25/10/2021
+87;Moulin;"0676624893";moulin@yahoo.com;27, Rue du Port;69008;Lyon 8eme;11/10/2021;25/10/2021;26/10/2021;Gilbert;"0723974406";25, Rue Sainte-Marie;69160;Tassin-la-Demi-Lune;28/10/2021
+88;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;13/10/2021;18/10/2021;21/10/2021;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;22/10/2021
+89;Chapman;"0648204390";chapman@yahoo.com;38, Avenue de Verdun;69570;Dardilly;18/10/2021;;;Guichard;"0773471827";18, Boulevard de l'Yser;69500;Bron;
+90;Vallée;"0620818268";vallée@protonmail.com;9, Avenue de Marseille;69130;Écully;18/10/2021;20/10/2021;04/11/2021;Vallée;"0620818268";9, Avenue de Marseille;69130;Écully;09/11/2021
+91;Boutique Fabrique de Rêves;"0648624826";fabrique_de_rêves@bbox.fr;48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;18/10/2021;25/10/2021;08/11/2021;;"";;;;
+92;Rousseau;"0662474575";rousseau@yahoo.com;43, Avenue de Rennes;69003;Lyon 3eme;18/10/2021;26/10/2021;28/10/2021;Rousseau;"0662474575";43, Avenue de Rennes;69003;Lyon 3eme;28/10/2021
+93;Jacquet;"0796799393";jacquet@laposte.net;38, Rue des Merles;69310;Oullins-Pierre-Bénite;18/10/2021;28/10/2021;10/11/2021;;"";;;;
+94;Dehousse;"0691450450";dehousse@orange.fr;14, Rue Victor Hugo;69009;Lyon 9eme;19/10/2021;27/10/2021;03/11/2021;Dehousse;"0691450450";14, Rue Victor Hugo;69009;Lyon 9eme;08/11/2021
+95;Montel;"0624769746";montel@bbox.fr;37, Rue des Tilleuls;69800;Saint-Priest;19/10/2021;02/11/2021;05/11/2021;Montel;"0624769746";37, Rue des Tilleuls;69800;Saint-Priest;10/11/2021
+96;Baron;"0626079280";baron@orange.fr;34, Boulevard de la République;69700;Givors;20/10/2021;29/10/2021;10/11/2021;Baron;"0626079280";34, Boulevard de la République;69700;Givors;10/11/2021
+97;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;21/10/2021;22/10/2021;28/10/2021;;"";;;;
+98;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;21/10/2021;26/10/2021;28/10/2021;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;02/11/2021
+99;Bouvier;"0673496436";bouvier@gmail.com;31, Rue Saint-Martin;69330;Meyzieu;21/10/2021;26/10/2021;08/11/2021;Guichard;"0773471827";18, Boulevard de l'Yser;69500;Bron;10/11/2021
+100;Guillemette;"0650129632";guillemette@laposte.net;1, Rue des Cigognes;69410;Champagne-au-Mont-d'Or;21/10/2021;28/10/2021;02/11/2021;;"";;;;
+101;Bertin;"0773998194";bertin@orange.fr;43, Rue des Jardins;69340;Francheville;21/10/2021;28/10/2021;04/11/2021;Garin;"0633721410";18, Boulevard des Allobroges;69320;Feyzin;08/11/2021
+102;Vallée;"0620818268";vallée@protonmail.com;9, Avenue de Marseille;69130;Écully;21/10/2021;04/11/2021;10/11/2021;Vidal;"0752001737";48, Rue de la Fraternité;69100;Villeurbanne;10/11/2021
+103;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;22/10/2021;05/11/2021;10/11/2021;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;10/11/2021
+104;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;26/10/2021;26/10/2021;04/11/2021;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;05/11/2021
+105;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;26/10/2021;27/10/2021;10/11/2021;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;10/11/2021
+106;Dupont;"0644642517";dupont@sfr.fr;4, Avenue du Président Kennedy;69320;Feyzin;26/10/2021;29/10/2021;10/11/2021;Dubois;"0692607439";23, Rue de la Convention;69330;Meyzieu;10/11/2021
+107;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;27/10/2021;03/11/2021;08/11/2021;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;09/11/2021
+108;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;27/10/2021;08/11/2021;10/11/2021;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;10/11/2021
+109;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;27/10/2021;08/11/2021;10/11/2021;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;10/11/2021
+110;Restaurant Oasis Gourmande;"0747796941";oasis_gourmande@protonmail.com;46, Rue des Acacias;69130;Écully;27/10/2021;09/11/2021;10/11/2021;;"";;;;
+111;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;27/10/2021;09/11/2021;10/11/2021;;"";;;;
+112;Renault;"0785024707";renault@orange.fr;48, Avenue de Clermont;69890;La Tour-de-Salvagny;28/10/2021;05/11/2021;10/11/2021;David;"0677688417";42, Rue des Tilleuls;69390;Vernaison;10/11/2021
+113;Boutique Fabrique de Rêves;"0648624826";fabrique_de_rêves@bbox.fr;48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;29/10/2021;08/11/2021;10/11/2021;Boutique Fabrique de Rêves;"0648624826";48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;10/11/2021
+114;Delarue;"0651458072";delarue@free.fr;1, Rue de l'Église;69330;Meyzieu;29/10/2021;09/11/2021;10/11/2021;Jacquet;"0796799393";38, Rue des Merles;69310;Oullins-Pierre-Bénite;10/11/2021
+115;Laurent;"0795980616";laurent@orange.fr;20, Rue des Bois;69130;Écully;03/11/2021;05/11/2021;10/11/2021;Brochet;"0768399605";18, Avenue de Wagram;69680;Chassieu;10/11/2021
+116;Descamps;"0766585806";descamps@orange.fr;43, Rue Saint-Jacques;69370;Saint-Didier-au-Mont-d'Or;03/11/2021;09/11/2021;10/11/2021;;"";;;;
+117;Schneider;"0668040251";schneider@gmail.com;23, Rue des Soldats;69800;Saint-Priest;04/11/2021;08/11/2021;10/11/2021;Schneider;"0668040251";23, Rue des Soldats;69800;Saint-Priest;10/11/2021
+118;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;04/11/2021;09/11/2021;10/11/2021;;"";;;;
+119;Brochet;"0768399605";brochet@sfr.fr;18, Avenue de Wagram;69680;Chassieu;04/11/2021;09/11/2021;10/11/2021;Brochet;"0768399605";18, Avenue de Wagram;69680;Chassieu;10/11/2021
+120;Moreau;"0626191708";moreau@outlook.com;37, Boulevard des Anglais;69330;Meyzieu;05/11/2021;05/11/2021;10/11/2021;;"";;;;
+121;Benedetti;"0781632325";benedetti@orange.fr;32, Boulevard des Gaulois;69280;Marcy-l'Étoile;05/11/2021;09/11/2021;10/11/2021;Chapman;"0648204390";38, Avenue de Verdun;69570;Dardilly;10/11/2021
+122;Mallet;"0764950337";mallet@outlook.com;5, Rue du Château;69006;Lyon 6eme;05/11/2021;09/11/2021;10/11/2021;Courtois;"0794777965";36, Boulevard des Pyrénées;69200;Vénissieux;10/11/2021
+123;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;05/11/2021;09/11/2021;10/11/2021;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;10/11/2021
+124;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;08/11/2021;09/11/2021;10/11/2021;Boutique Coin Précieux;"0785431549";3, Rue des Tilleuls;69200;Vénissieux;10/11/2021
+125;Serrano;"0746767520";serrano@gmail.com;5, Rue de la Concorde;69200;Vénissieux;08/11/2021;09/11/2021;10/11/2021;Serrano;"0746767520";5, Rue de la Concorde;69200;Vénissieux;10/11/2021
+126;Goutte;"0679991674";goutte@icloud.com;28, Avenue de Tourville;69120;Vaulx-en-Velin;01/04/2022;06/04/2022;18/04/2022;Petit;"0688609527";19, Rue des Nuages;69680;Chassieu;19/04/2022
+127;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;04/04/2022;07/04/2022;12/04/2022;;"";;;;
+128;Restaurant Oasis Gourmande;"0747796941";oasis_gourmande@protonmail.com;46, Rue des Acacias;69130;Écully;04/04/2022;07/04/2022;14/04/2022;;"";;;;
+129;Simon;"0785242019";simon@sfr.fr;1, Rue de la Gare;69110;Sainte-Foy-lès-Lyon;04/04/2022;13/04/2022;18/04/2022;Picard;"0735607975";30, Rue de la Liberté;69380;Lissieu;19/04/2022
+130;François;"0658732580";françois@gmail.com;49, Rue Saint-Sulpice;69780;Mions;05/04/2022;11/04/2022;22/04/2022;Aubry;"0755210517";28, Avenue de Saxe;69320;Feyzin;26/04/2022
+131;Rivière;"0672516067";rivière@orange.fr;10, Avenue de Dijon;69500;Bron;05/04/2022;12/04/2022;13/04/2022;;"";;;;
+132;Brun;"0612871619";brun@gmail.com;28, Rue des Artisans;69760;Limonest;06/04/2022;07/04/2022;11/04/2022;;"";;;;
+133;Tanguy;"0636010054";tanguy@bbox.fr;47, Rue des Étoiles;69680;Chassieu;06/04/2022;12/04/2022;14/04/2022;;"";;;;
+134;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;06/04/2022;12/04/2022;15/04/2022;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;15/04/2022
+135;Mathieu;"0729520448";mathieu@yahoo.com;4, Boulevard du Maréchal Pétain;69730;Genay;06/04/2022;14/04/2022;27/04/2022;Mathieu;"0729520448";4, Boulevard du Maréchal Pétain;69730;Genay;29/04/2022
+136;Vallée;"0620818268";vallée@protonmail.com;9, Avenue de Marseille;69130;Écully;06/04/2022;14/04/2022;27/04/2022;Deschamps;"0696182788";10, Rue des Coquelicots;69004;Lyon 4eme;29/04/2022
+137;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;07/04/2022;13/04/2022;18/04/2022;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;18/04/2022
+138;Brun;"0612871619";brun@gmail.com;28, Rue des Artisans;69760;Limonest;07/04/2022;15/04/2022;20/04/2022;Royer;"0725836057";30, Rue Saint-Jean;69360;Solaize;25/04/2022
+139;Gilbert;"0723974406";gilbert@orange.fr;25, Rue Sainte-Marie;69160;Tassin-la-Demi-Lune;08/04/2022;14/04/2022;26/04/2022;;"";;;;
+140;Restaurant Festin Royal;"0677778735";festin_royal@yahoo.com;30, Rue Victor Hugo;69250;Neuville-sur-Saône;08/04/2022;19/04/2022;27/04/2022;;"";;;;
+141;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;11/04/2022;14/04/2022;18/04/2022;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;21/04/2022
+142;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;11/04/2022;14/04/2022;19/04/2022;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;19/04/2022
+143;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;11/04/2022;19/04/2022;26/04/2022;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;28/04/2022
+144;Richard;"0635337022";richard@orange.fr;4, Rue des Agriculteurs;69260;Charbonnières-les-Bains;11/04/2022;20/04/2022;29/04/2022;Deleuze;"0637130330";47, Avenue de la Division Leclerc;69280;Marcy-l'Étoile;29/04/2022
+145;Henry;"0688084294";henry@bbox.fr;37, Boulevard de Verdun;69660;Collonges-au-Mont-d'Or;12/04/2022;13/04/2022;19/04/2022;Henry;"0688084294";37, Boulevard de Verdun;69660;Collonges-au-Mont-d'Or;22/04/2022
+146;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;12/04/2022;18/04/2022;20/04/2022;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;21/04/2022
+147;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;12/04/2022;20/04/2022;27/04/2022;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;29/04/2022
+148;Deleuze;"0637130330";deleuze@icloud.com;47, Avenue de la Division Leclerc;69280;Marcy-l'Étoile;12/04/2022;20/04/2022;27/04/2022;Berger;"0610094283";34, Rue des Résistants;69150;Décines-Charpieu;29/04/2022
+149;Restaurant Artisan des Saveurs;"0694021431";artisan_des_saveurs@icloud.com;33, Rue Sainte-Catherine;69700;Givors;12/04/2022;25/04/2022;29/04/2022;;"";;;;
+150;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;12/04/2022;26/04/2022;29/04/2022;;"";;;;
+151;Restaurant Esprit du Sud;"0620605888";esprit_du_sud@laposte.net;9, Rue des Merles;69230;Saint-Genis-Laval;13/04/2022;13/04/2022;18/04/2022;;"";;;;
+152;Aubry;"0755210517";aubry@orange.fr;28, Avenue de Saxe;69320;Feyzin;13/04/2022;14/04/2022;25/04/2022;Aubry;"0755210517";28, Avenue de Saxe;69320;Feyzin;25/04/2022
+153;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;13/04/2022;22/04/2022;29/04/2022;;"";;;;
+154;Vallée;"0620818268";vallée@protonmail.com;9, Avenue de Marseille;69130;Écully;13/04/2022;27/04/2022;29/04/2022;Vallée;"0620818268";9, Avenue de Marseille;69130;Écully;29/04/2022
+155;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;14/04/2022;14/04/2022;19/04/2022;;"";;;;
+156;Caron;"0736175261";caron@icloud.com;37, Rue Sainte-Marie;69290;Craponne;14/04/2022;14/04/2022;19/04/2022;Vallée;"0620818268";9, Avenue de Marseille;69130;Écully;20/04/2022
+157;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;14/04/2022;18/04/2022;21/04/2022;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;26/04/2022
+158;Michaud;"0636732048";michaud@yahoo.com;47, Avenue de Wagram;69780;Mions;14/04/2022;19/04/2022;20/04/2022;Duval;"0659520096";40, Rue des Pâquerettes;69410;Champagne-au-Mont-d'Or;20/04/2022
+159;Michaud;"0636732048";michaud@yahoo.com;47, Avenue de Wagram;69780;Mions;14/04/2022;21/04/2022;26/04/2022;Michaud;"0636732048";47, Avenue de Wagram;69780;Mions;28/04/2022
+160;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;15/04/2022;18/04/2022;26/04/2022;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;27/04/2022
+161;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;15/04/2022;22/04/2022;26/04/2022;;"";;;;
+162;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;15/04/2022;22/04/2022;28/04/2022;;"";;;;
+163;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;15/04/2022;22/04/2022;29/04/2022;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;29/04/2022
+164;Vallée;"0620818268";vallée@protonmail.com;9, Avenue de Marseille;69130;Écully;18/04/2022;18/04/2022;29/04/2022;Tanguy;"0636010054";47, Rue des Étoiles;69680;Chassieu;29/04/2022
+165;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;18/04/2022;21/04/2022;25/04/2022;;"";;;;
+166;Picard;"0735607975";picard@icloud.com;30, Rue de la Liberté;69380;Lissieu;18/04/2022;25/04/2022;28/04/2022;Picard;"0735607975";30, Rue de la Liberté;69380;Lissieu;29/04/2022
+167;Restaurant Oasis Gourmande;"0747796941";oasis_gourmande@protonmail.com;46, Rue des Acacias;69130;Écully;19/04/2022;20/04/2022;26/04/2022;;"";;;;
+168;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;19/04/2022;21/04/2022;29/04/2022;;"";;;;
+169;Simon;"0785242019";simon@sfr.fr;1, Rue de la Gare;69110;Sainte-Foy-lès-Lyon;19/04/2022;22/04/2022;29/04/2022;Rey;"0742332157";23, Rue du Général de Gaulle;69360;Solaize;29/04/2022
+170;Benedetti;"0781632325";benedetti@orange.fr;32, Boulevard des Gaulois;69280;Marcy-l'Étoile;20/04/2022;;;;"";;;;
+171;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;20/04/2022;21/04/2022;28/04/2022;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;29/04/2022
+172;Vasseur;"0639070158";vasseur@orange.fr;27, Boulevard du Maréchal Pétain;69380;Lissieu;20/04/2022;25/04/2022;29/04/2022;Boucher;"0638781559";8, Rue Saint-Ouen;69380;Lissieu;29/04/2022
+173;Joly;"0644846114";joly@sfr.fr;43, Rue du 11 Novembre 1918;69230;Saint-Genis-Laval;20/04/2022;27/04/2022;29/04/2022;;"";;;;
+174;Restaurant Saveurs Italiennes;"0615865995";saveurs_italiennes@sfr.fr;25, Rue de la Liberté;69007;Lyon 7eme;20/04/2022;28/04/2022;29/04/2022;;"";;;;
+175;Tanguy;"0636010054";tanguy@bbox.fr;47, Rue des Étoiles;69680;Chassieu;20/04/2022;28/04/2022;29/04/2022;;"";;;;
+176;Rochet;"0669381286";rochet@free.fr;13, Boulevard du Maréchal Pétain;69390;Vernaison;20/04/2022;28/04/2022;29/04/2022;Gilbert;"0723974406";25, Rue Sainte-Marie;69160;Tassin-la-Demi-Lune;29/04/2022
+177;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;21/04/2022;26/04/2022;28/04/2022;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;28/04/2022
+178;Martin;"0635242367";martin@orange.fr;33, Rue des Instituteurs;69570;Dardilly;21/04/2022;28/04/2022;29/04/2022;;"";;;;
+179;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;21/04/2022;28/04/2022;29/04/2022;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;29/04/2022
+180;Dufresne;"0641178956";dufresne@icloud.com;30, Rue Saint-Augustin;69390;Vernaison;21/04/2022;28/04/2022;29/04/2022;Castel;"0654645684";35, Rue Saint-Victor;69650;Saint-Germain-au-Mont-d'Or;29/04/2022
+181;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;22/04/2022;26/04/2022;27/04/2022;;"";;;;
+182;Gauthier;"0696977450";gauthier@protonmail.com;48, Rue des Lilas;69007;Lyon 7eme;22/04/2022;27/04/2022;29/04/2022;Gauthier;"0696977450";48, Rue des Lilas;69007;Lyon 7eme;29/04/2022
+183;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;22/04/2022;28/04/2022;29/04/2022;Boutique Coin Précieux;"0785431549";3, Rue des Tilleuls;69200;Vénissieux;29/04/2022
+184;Jacquet;"0796799393";jacquet@laposte.net;38, Rue des Merles;69310;Oullins-Pierre-Bénite;22/04/2022;28/04/2022;29/04/2022;Jacquet;"0796799393";38, Rue des Merles;69310;Oullins-Pierre-Bénite;29/04/2022
+185;Deleuze;"0637130330";deleuze@icloud.com;47, Avenue de la Division Leclerc;69280;Marcy-l'Étoile;25/04/2022;28/04/2022;29/04/2022;Deleuze;"0637130330";47, Avenue de la Division Leclerc;69280;Marcy-l'Étoile;29/04/2022
+186;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;26/04/2022;26/04/2022;29/04/2022;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;29/04/2022
+187;Blanc;"0692609392";blanc@gmail.com;10, Rue des Coquelicots;69100;Villeurbanne;26/04/2022;26/04/2022;29/04/2022;Lucas;"0692075293";48, Avenue de Marseille;69150;Décines-Charpieu;29/04/2022
+188;Lucas;"0692075293";lucas@sfr.fr;48, Avenue de Marseille;69150;Décines-Charpieu;26/04/2022;28/04/2022;29/04/2022;;"";;;;
+189;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;26/04/2022;28/04/2022;29/04/2022;;"";;;;
+190;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;26/04/2022;28/04/2022;29/04/2022;Boutique Coin Précieux;"0785431549";3, Rue des Tilleuls;69200;Vénissieux;29/04/2022
+191;Courtois;"0794777965";courtois@outlook.com;36, Boulevard des Pyrénées;69200;Vénissieux;26/04/2022;28/04/2022;29/04/2022;Courtois;"0794777965";36, Boulevard des Pyrénées;69200;Vénissieux;29/04/2022
+192;Goutte;"0679991674";goutte@icloud.com;28, Avenue de Tourville;69120;Vaulx-en-Velin;26/04/2022;28/04/2022;29/04/2022;Goutte;"0679991674";28, Avenue de Tourville;69120;Vaulx-en-Velin;29/04/2022
+193;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;27/04/2022;28/04/2022;29/04/2022;;"";;;;
+194;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;27/04/2022;28/04/2022;29/04/2022;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;29/04/2022
+195;Olivier;"0652790453";olivier@sfr.fr;27, Rue Sainte-Catherine;69570;Dardilly;27/04/2022;28/04/2022;29/04/2022;Olivier;"0652790453";27, Rue Sainte-Catherine;69570;Dardilly;29/04/2022
+196;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;27/04/2022;28/04/2022;29/04/2022;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;29/04/2022
+197;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;27/04/2022;28/04/2022;29/04/2022;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;29/04/2022
+198;Martin;"0635242367";martin@orange.fr;33, Rue des Instituteurs;69570;Dardilly;01/12/2022;01/12/2022;07/12/2022;Martin;"0635242367";33, Rue des Instituteurs;69570;Dardilly;12/12/2022
+199;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;01/12/2022;02/12/2022;14/12/2022;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;16/12/2022
+200;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;01/12/2022;06/12/2022;12/12/2022;;"";;;;
+201;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;01/12/2022;08/12/2022;13/12/2022;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;16/12/2022
+202;Benedetti;"0781632325";benedetti@orange.fr;32, Boulevard des Gaulois;69280;Marcy-l'Étoile;01/12/2022;08/12/2022;16/12/2022;Benedetti;"0781632325";32, Boulevard des Gaulois;69280;Marcy-l'Étoile;21/12/2022
+203;Gauthier;"0696977450";gauthier@protonmail.com;48, Rue des Lilas;69007;Lyon 7eme;01/12/2022;14/12/2022;19/12/2022;Gauthier;"0696977450";48, Rue des Lilas;69007;Lyon 7eme;19/12/2022
+204;Picard;"0735607975";picard@icloud.com;30, Rue de la Liberté;69380;Lissieu;02/12/2022;07/12/2022;15/12/2022;Fournier;"0732561177";35, Rue Saint-Sulpice;69310;Oullins-Pierre-Bénite;20/12/2022
+205;Blanchard;"0668920585";blanchard@gmail.com;23, Avenue de Friedland;69006;Lyon 6eme;02/12/2022;08/12/2022;13/12/2022;Guichard;"0773471827";18, Boulevard de l'Yser;69500;Bron;14/12/2022
+206;Richard;"0635337022";richard@orange.fr;4, Rue des Agriculteurs;69260;Charbonnières-les-Bains;05/12/2022;07/12/2022;15/12/2022;Richard;"0635337022";4, Rue des Agriculteurs;69260;Charbonnières-les-Bains;16/12/2022
+207;Dupuis;"0639509781";dupuis@laposte.net;25, Avenue des Champs-Élysées;69320;Feyzin;05/12/2022;13/12/2022;19/12/2022;Caron;"0736175261";37, Rue Sainte-Marie;69290;Craponne;22/12/2022
+208;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;06/12/2022;06/12/2022;15/12/2022;;"";;;;
+209;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;06/12/2022;12/12/2022;15/12/2022;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;16/12/2022
+210;Gagnon;"0732683300";gagnon@outlook.com;27, Rue Saint-Joseph;69004;Lyon 4eme;06/12/2022;19/12/2022;26/12/2022;Gagnon;"0732683300";27, Rue Saint-Joseph;69004;Lyon 4eme;27/12/2022
+211;Gauthier;"0696977450";gauthier@protonmail.com;48, Rue des Lilas;69007;Lyon 7eme;06/12/2022;20/12/2022;22/12/2022;;"";;;;
+212;Restaurant Esprit du Sud;"0620605888";esprit_du_sud@laposte.net;9, Rue des Merles;69230;Saint-Genis-Laval;07/12/2022;14/12/2022;19/12/2022;;"";;;;
+213;Rivière;"0672516067";rivière@orange.fr;10, Avenue de Dijon;69500;Bron;07/12/2022;14/12/2022;22/12/2022;Debord;"0724559153";20, Rue des Colibris;69120;Vaulx-en-Velin;23/12/2022
+214;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;07/12/2022;19/12/2022;22/12/2022;;"";;;;
+215;Vasseur;"0639070158";vasseur@orange.fr;27, Boulevard du Maréchal Pétain;69380;Lissieu;08/12/2022;08/12/2022;20/12/2022;Vasseur;"0639070158";27, Boulevard du Maréchal Pétain;69380;Lissieu;20/12/2022
+216;Thomas;"0771670823";thomas@bbox.fr;26, Rue Saint-Marcel;69250;Neuville-sur-Saône;08/12/2022;19/12/2022;29/12/2022;;"";;;;
+217;Dupont;"0644642517";dupont@sfr.fr;4, Avenue du Président Kennedy;69320;Feyzin;08/12/2022;19/12/2022;29/12/2022;Dupont;"0644642517";4, Avenue du Président Kennedy;69320;Feyzin;29/12/2022
+218;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;09/12/2022;12/12/2022;16/12/2022;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;19/12/2022
+219;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;09/12/2022;14/12/2022;19/12/2022;Boutique Coin Précieux;"0785431549";3, Rue des Tilleuls;69200;Vénissieux;20/12/2022
+220;Mottet;"0672745223";mottet@yahoo.com;41, Avenue du Maréchal Foch;69006;Lyon 6eme;09/12/2022;14/12/2022;21/12/2022;Mottet;"0672745223";41, Avenue du Maréchal Foch;69006;Lyon 6eme;22/12/2022
+221;Olivier;"0652790453";olivier@sfr.fr;27, Rue Sainte-Catherine;69570;Dardilly;09/12/2022;15/12/2022;21/12/2022;Olivier;"0652790453";27, Rue Sainte-Catherine;69570;Dardilly;26/12/2022
+222;Petit;"0688609527";petit@protonmail.com;19, Rue des Nuages;69680;Chassieu;09/12/2022;15/12/2022;22/12/2022;Petit;"0688609527";19, Rue des Nuages;69680;Chassieu;22/12/2022
+223;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;09/12/2022;23/12/2022;29/12/2022;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;29/12/2022
+224;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;09/12/2022;23/12/2022;29/12/2022;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;29/12/2022
+225;Moreau;"0626191708";moreau@outlook.com;37, Boulevard des Anglais;69330;Meyzieu;12/12/2022;13/12/2022;14/12/2022;Moreau;"0626191708";37, Boulevard des Anglais;69330;Meyzieu;16/12/2022
+226;Dubois;"0692607439";dubois@yahoo.com;23, Rue de la Convention;69330;Meyzieu;12/12/2022;13/12/2022;16/12/2022;Mercier;"0779581408";42, Boulevard du Maréchal Juin;69160;Tassin-la-Demi-Lune;16/12/2022
+227;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;12/12/2022;20/12/2022;27/12/2022;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;29/12/2022
+228;Royer;"0725836057";royer@laposte.net;30, Rue Saint-Jean;69360;Solaize;12/12/2022;26/12/2022;29/12/2022;Boutin;"0641072522";24, Rue des Déportés;69190;Saint-Fons;29/12/2022
+229;Thomas;"0771670823";thomas@bbox.fr;26, Rue Saint-Marcel;69250;Neuville-sur-Saône;13/12/2022;16/12/2022;23/12/2022;Simon;"0785242019";1, Rue de la Gare;69110;Sainte-Foy-lès-Lyon;27/12/2022
+230;Martin;"0635242367";martin@orange.fr;33, Rue des Instituteurs;69570;Dardilly;13/12/2022;19/12/2022;23/12/2022;Martin;"0635242367";33, Rue des Instituteurs;69570;Dardilly;23/12/2022
+231;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;13/12/2022;21/12/2022;27/12/2022;Boutique Coin Précieux;"0785431549";3, Rue des Tilleuls;69200;Vénissieux;29/12/2022
+232;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;13/12/2022;23/12/2022;29/12/2022;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;29/12/2022
+233;Thomson;"0642260931";thomson@hotmail.com;19, Rue des Héros;69340;Francheville;14/12/2022;22/12/2022;26/12/2022;Thomson;"0642260931";19, Rue des Héros;69340;Francheville;28/12/2022
+234;Chanteux;"0653511894";chanteux@orange.fr;9, Boulevard du Maréchal Juin;69700;Givors;14/12/2022;23/12/2022;26/12/2022;Delarue;"0651458072";1, Rue de l'Église;69330;Meyzieu;26/12/2022
+235;Petit;"0688609527";petit@protonmail.com;19, Rue des Nuages;69680;Chassieu;14/12/2022;26/12/2022;29/12/2022;Petit;"0688609527";19, Rue des Nuages;69680;Chassieu;29/12/2022
+236;Courtois;"0794777965";courtois@outlook.com;36, Boulevard des Pyrénées;69200;Vénissieux;15/12/2022;20/12/2022;29/12/2022;Courtois;"0794777965";36, Boulevard des Pyrénées;69200;Vénissieux;29/12/2022
+237;Guichard;"0773471827";guichard@free.fr;18, Boulevard de l'Yser;69500;Bron;15/12/2022;28/12/2022;29/12/2022;;"";;;;
+238;Thomas;"0771670823";thomas@bbox.fr;26, Rue Saint-Marcel;69250;Neuville-sur-Saône;15/12/2022;28/12/2022;29/12/2022;Thomas;"0771670823";26, Rue Saint-Marcel;69250;Neuville-sur-Saône;29/12/2022
+239;Serrano;"0746767520";serrano@gmail.com;5, Rue de la Concorde;69200;Vénissieux;16/12/2022;20/12/2022;27/12/2022;Boulanger;"0722016906";10, Rue Saint-Nicolas;69290;Craponne;29/12/2022
+240;Renaud;"0658743912";renaud@bbox.fr;33, Boulevard du Général de Gaulle;69310;Oullins-Pierre-Bénite;16/12/2022;21/12/2022;28/12/2022;Renaud;"0658743912";33, Boulevard du Général de Gaulle;69310;Oullins-Pierre-Bénite;29/12/2022
+241;Bouvier;"0673496436";bouvier@gmail.com;31, Rue Saint-Martin;69330;Meyzieu;16/12/2022;22/12/2022;29/12/2022;;"";;;;
+242;Boulanger;"0722016906";boulanger@gmail.com;10, Rue Saint-Nicolas;69290;Craponne;16/12/2022;22/12/2022;29/12/2022;Bertin;"0773998194";43, Rue des Jardins;69340;Francheville;29/12/2022
+243;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;16/12/2022;28/12/2022;29/12/2022;;"";;;;
+244;Courtois;"0794777965";courtois@outlook.com;36, Boulevard des Pyrénées;69200;Vénissieux;19/12/2022;21/12/2022;27/12/2022;;"";;;;
+245;Rogers;"0642236192";rogers@orange.fr;27, Boulevard des Poilus;69380;Lissieu;19/12/2022;21/12/2022;29/12/2022;Rogers;"0642236192";27, Boulevard des Poilus;69380;Lissieu;29/12/2022
+246;Guillemette;"0650129632";guillemette@laposte.net;1, Rue des Cigognes;69410;Champagne-au-Mont-d'Or;19/12/2022;23/12/2022;29/12/2022;Guillemette;"0650129632";1, Rue des Cigognes;69410;Champagne-au-Mont-d'Or;29/12/2022
+247;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;19/12/2022;28/12/2022;29/12/2022;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;29/12/2022
+248;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;19/12/2022;28/12/2022;29/12/2022;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;29/12/2022
+249;Gauthier;"0696977450";gauthier@protonmail.com;48, Rue des Lilas;69007;Lyon 7eme;20/12/2022;20/12/2022;29/12/2022;Mathieu;"0729520448";4, Boulevard du Maréchal Pétain;69730;Genay;29/12/2022
+250;Lemoine;"0715303722";lemoine@bbox.fr;16, Rue de la Solidarité;69500;Bron;20/12/2022;28/12/2022;29/12/2022;Lemoine;"0715303722";16, Rue de la Solidarité;69500;Bron;29/12/2022
+251;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;20/12/2022;28/12/2022;29/12/2022;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;29/12/2022
+252;Restaurant Festin Royal;"0677778735";festin_royal@yahoo.com;30, Rue Victor Hugo;69250;Neuville-sur-Saône;21/12/2022;21/12/2022;28/12/2022;;"";;;;
+253;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;21/12/2022;21/12/2022;29/12/2022;Boutique Coin Précieux;"0785431549";3, Rue des Tilleuls;69200;Vénissieux;29/12/2022
+254;Michaud;"0636732048";michaud@yahoo.com;47, Avenue de Wagram;69780;Mions;21/12/2022;22/12/2022;29/12/2022;Montel;"0624769746";37, Rue des Tilleuls;69800;Saint-Priest;29/12/2022
+255;Debord;"0724559153";debord@gmail.com;20, Rue des Colibris;69120;Vaulx-en-Velin;21/12/2022;26/12/2022;29/12/2022;Robert;"0774537467";38, Avenue de Clermont;69200;Vénissieux;29/12/2022
+256;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;22/12/2022;22/12/2022;29/12/2022;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;29/12/2022
+257;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;22/12/2022;23/12/2022;26/12/2022;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;29/12/2022
+258;Brochet;"0768399605";brochet@sfr.fr;18, Avenue de Wagram;69680;Chassieu;22/12/2022;27/12/2022;29/12/2022;Brochet;"0768399605";18, Avenue de Wagram;69680;Chassieu;29/12/2022
+259;Restaurant Saveurs Italiennes;"0615865995";saveurs_italiennes@sfr.fr;25, Rue de la Liberté;69007;Lyon 7eme;22/12/2022;28/12/2022;29/12/2022;;"";;;;
+260;Jacquet;"0796799393";jacquet@laposte.net;38, Rue des Merles;69310;Oullins-Pierre-Bénite;22/12/2022;28/12/2022;29/12/2022;Boucher;"0638781559";8, Rue Saint-Ouen;69380;Lissieu;29/12/2022
+261;Garnier;"0790892437";garnier@free.fr;11, Boulevard des Ardennes;69360;Solaize;23/12/2022;27/12/2022;29/12/2022;Boyer;"0675016227";3, Boulevard Victor Hugo;69130;Écully;29/12/2022
+262;Picard;"0735607975";picard@icloud.com;30, Rue de la Liberté;69380;Lissieu;23/12/2022;28/12/2022;29/12/2022;Roux;"0650504324";49, Rue des Hirondelles;69003;Lyon 3eme;29/12/2022
+263;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;23/12/2022;28/12/2022;29/12/2022;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;29/12/2022
+264;Renault;"0785024707";renault@orange.fr;48, Avenue de Clermont;69890;La Tour-de-Salvagny;26/12/2022;28/12/2022;29/12/2022;Renault;"0785024707";48, Avenue de Clermont;69890;La Tour-de-Salvagny;29/12/2022
+265;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;26/12/2022;28/12/2022;29/12/2022;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;29/12/2022
+266;Mottet;"0672745223";mottet@yahoo.com;41, Avenue du Maréchal Foch;69006;Lyon 6eme;26/12/2022;28/12/2022;29/12/2022;Roussel;"0612584833";36, Rue de l'Industrie;69680;Chassieu;29/12/2022
+267;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;26/12/2022;28/12/2022;29/12/2022;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;29/12/2022
+268;Restaurant Table Enchantée;"0720276574";table_enchantée@outlook.com;2, Avenue du Général Leclerc;69410;Champagne-au-Mont-d'Or;27/12/2022;27/12/2022;29/12/2022;;"";;;;
+269;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;27/12/2022;28/12/2022;29/12/2022;;"";;;;
+270;Marchand;"0766682828";marchand@outlook.com;33, Boulevard des Belges;69540;Irigny;27/12/2022;28/12/2022;29/12/2022;Marchand;"0766682828";33, Boulevard des Belges;69540;Irigny;29/12/2022
+271;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;01/06/2023;05/06/2023;07/06/2023;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;12/06/2023
+272;Gros;"0730578978";gros@icloud.com;28, Rue des Agriculteurs;69110;Sainte-Foy-lès-Lyon;01/06/2023;05/06/2023;08/06/2023;Rey;"0742332157";23, Rue du Général de Gaulle;69360;Solaize;12/06/2023
+273;Rivière;"0672516067";rivière@orange.fr;10, Avenue de Dijon;69500;Bron;01/06/2023;05/06/2023;14/06/2023;Guichard;"0773471827";18, Boulevard de l'Yser;69500;Bron;19/06/2023
+274;Guerin;"0756352637";guerin@free.fr;27, Avenue de Lille;69800;Saint-Priest;01/06/2023;14/06/2023;15/06/2023;;"";;;;
+275;Restaurant Cuisine Ancienne;"0674460059";cuisine_ancienne@protonmail.com;49, Rue du Soleil;69800;Saint-Priest;02/06/2023;12/06/2023;14/06/2023;;"";;;;
+276;Lucas;"0692075293";lucas@sfr.fr;48, Avenue de Marseille;69150;Décines-Charpieu;02/06/2023;15/06/2023;20/06/2023;Bernard;"0798767626";8, Avenue de Lyon;69250;Neuville-sur-Saône;20/06/2023
+277;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;02/06/2023;15/06/2023;20/06/2023;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;21/06/2023
+278;Schneider;"0668040251";schneider@gmail.com;23, Rue des Soldats;69800;Saint-Priest;05/06/2023;05/06/2023;09/06/2023;Mercier;"0779581408";42, Boulevard du Maréchal Juin;69160;Tassin-la-Demi-Lune;14/06/2023
+279;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;05/06/2023;06/06/2023;19/06/2023;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;21/06/2023
+280;Blanchard;"0668920585";blanchard@gmail.com;23, Avenue de Friedland;69006;Lyon 6eme;05/06/2023;12/06/2023;13/06/2023;Blanchard;"0668920585";23, Avenue de Friedland;69006;Lyon 6eme;16/06/2023
+281;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;05/06/2023;14/06/2023;20/06/2023;;"";;;;
+282;Benoît;"0641640798";benoît@bbox.fr;19, Rue du Château;69140;Rillieux-la-Pape;05/06/2023;16/06/2023;28/06/2023;Garnier;"0790892437";11, Boulevard des Ardennes;69360;Solaize;29/06/2023
+283;Sanchez;"0795748511";sanchez@bbox.fr;43, Boulevard des Gaulois;69100;Villeurbanne;06/06/2023;07/06/2023;13/06/2023;Thomas;"0771670823";26, Rue Saint-Marcel;69250;Neuville-sur-Saône;13/06/2023
+284;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;06/06/2023;08/06/2023;14/06/2023;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;19/06/2023
+285;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;06/06/2023;15/06/2023;26/06/2023;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;27/06/2023
+286;Delarue;"0651458072";delarue@free.fr;1, Rue de l'Église;69330;Meyzieu;06/06/2023;19/06/2023;23/06/2023;Delarue;"0651458072";1, Rue de l'Église;69330;Meyzieu;26/06/2023
+287;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;06/06/2023;19/06/2023;29/06/2023;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;29/06/2023
+288;Restaurant Oasis Gourmande;"0747796941";oasis_gourmande@protonmail.com;46, Rue des Acacias;69130;Écully;06/06/2023;20/06/2023;22/06/2023;;"";;;;
+289;Guerin;"0756352637";guerin@free.fr;27, Avenue de Lille;69800;Saint-Priest;07/06/2023;09/06/2023;16/06/2023;Hernandez;"0630992042";38, Rue des Martyrs;69450;Saint-Cyr-au-Mont-d'Or;16/06/2023
+290;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;07/06/2023;12/06/2023;15/06/2023;;"";;;;
+291;Fournier;"0732561177";fournier@gmail.com;35, Rue Saint-Sulpice;69310;Oullins-Pierre-Bénite;07/06/2023;13/06/2023;26/06/2023;;"";;;;
+292;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;07/06/2023;20/06/2023;29/06/2023;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;29/06/2023
+293;Mathieu;"0729520448";mathieu@yahoo.com;4, Boulevard du Maréchal Pétain;69730;Genay;07/06/2023;21/06/2023;23/06/2023;Castel;"0654645684";35, Rue Saint-Victor;69650;Saint-Germain-au-Mont-d'Or;27/06/2023
+294;Leclerc;"0610632417";leclerc@laposte.net;47, Rue des Coquelicots;69005;Lyon 5eme;08/06/2023;08/06/2023;13/06/2023;Leclerc;"0610632417";47, Rue des Coquelicots;69005;Lyon 5eme;15/06/2023
+295;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;08/06/2023;14/06/2023;16/06/2023;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;20/06/2023
+296;Boutique Fabrique de Rêves;"0648624826";fabrique_de_rêves@bbox.fr;48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;08/06/2023;15/06/2023;29/06/2023;Boutique Fabrique de Rêves;"0648624826";48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;29/06/2023
+297;Vasseur;"0639070158";vasseur@orange.fr;27, Boulevard du Maréchal Pétain;69380;Lissieu;08/06/2023;19/06/2023;26/06/2023;Vasseur;"0639070158";27, Boulevard du Maréchal Pétain;69380;Lissieu;26/06/2023
+298;Boutin;"0641072522";boutin@orange.fr;24, Rue des Déportés;69190;Saint-Fons;08/06/2023;19/06/2023;29/06/2023;;"";;;;
+299;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;09/06/2023;14/06/2023;28/06/2023;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;28/06/2023
+300;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;09/06/2023;19/06/2023;23/06/2023;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;26/06/2023
+301;Roussel;"0612584833";roussel@free.fr;36, Rue de l'Industrie;69680;Chassieu;09/06/2023;20/06/2023;29/06/2023;Roussel;"0612584833";36, Rue de l'Industrie;69680;Chassieu;29/06/2023
+302;Descamps;"0766585806";descamps@orange.fr;43, Rue Saint-Jacques;69370;Saint-Didier-au-Mont-d'Or;09/06/2023;21/06/2023;29/06/2023;Dupuis;"0639509781";25, Avenue des Champs-Élysées;69320;Feyzin;29/06/2023
+303;Leclerc;"0610632417";leclerc@laposte.net;47, Rue des Coquelicots;69005;Lyon 5eme;12/06/2023;20/06/2023;26/06/2023;Leclerc;"0610632417";47, Rue des Coquelicots;69005;Lyon 5eme;27/06/2023
+304;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;13/06/2023;15/06/2023;29/06/2023;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;29/06/2023
+305;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;13/06/2023;16/06/2023;20/06/2023;;"";;;;
+306;Roussel;"0612584833";roussel@free.fr;36, Rue de l'Industrie;69680;Chassieu;13/06/2023;19/06/2023;29/06/2023;Roussel;"0612584833";36, Rue de l'Industrie;69680;Chassieu;29/06/2023
+307;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;13/06/2023;20/06/2023;21/06/2023;;"";;;;
+308;Thomas;"0771670823";thomas@bbox.fr;26, Rue Saint-Marcel;69250;Neuville-sur-Saône;13/06/2023;21/06/2023;29/06/2023;;"";;;;
+309;Richard;"0635337022";richard@orange.fr;4, Rue des Agriculteurs;69260;Charbonnières-les-Bains;13/06/2023;23/06/2023;28/06/2023;;"";;;;
+310;Simon;"0785242019";simon@sfr.fr;1, Rue de la Gare;69110;Sainte-Foy-lès-Lyon;14/06/2023;;;Simon;"0785242019";1, Rue de la Gare;69110;Sainte-Foy-lès-Lyon;
+311;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;14/06/2023;16/06/2023;23/06/2023;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;27/06/2023
+312;Charron;"0772051520";charron@sfr.fr;11, Rue Sainte-Catherine;69008;Lyon 8eme;14/06/2023;20/06/2023;29/06/2023;;"";;;;
+313;Gagnon;"0732683300";gagnon@outlook.com;27, Rue Saint-Joseph;69004;Lyon 4eme;14/06/2023;27/06/2023;29/06/2023;;"";;;;
+314;Caron;"0736175261";caron@icloud.com;37, Rue Sainte-Marie;69290;Craponne;15/06/2023;16/06/2023;19/06/2023;Caron;"0736175261";37, Rue Sainte-Marie;69290;Craponne;22/06/2023
+315;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;15/06/2023;16/06/2023;27/06/2023;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;27/06/2023
+316;Brochet;"0768399605";brochet@sfr.fr;18, Avenue de Wagram;69680;Chassieu;15/06/2023;22/06/2023;29/06/2023;;"";;;;
+317;Rogers;"0642236192";rogers@orange.fr;27, Boulevard des Poilus;69380;Lissieu;15/06/2023;23/06/2023;29/06/2023;Renaud;"0658743912";33, Boulevard du Général de Gaulle;69310;Oullins-Pierre-Bénite;29/06/2023
+318;Roux;"0650504324";roux@laposte.net;49, Rue des Hirondelles;69003;Lyon 3eme;15/06/2023;27/06/2023;29/06/2023;;"";;;;
+319;Renard;"0790893058";renard@icloud.com;40, Avenue de Wagram;69009;Lyon 9eme;15/06/2023;27/06/2023;29/06/2023;Aubry;"0755210517";28, Avenue de Saxe;69320;Feyzin;29/06/2023
+320;Chapman;"0648204390";chapman@yahoo.com;38, Avenue de Verdun;69570;Dardilly;15/06/2023;28/06/2023;29/06/2023;Royer;"0725836057";30, Rue Saint-Jean;69360;Solaize;29/06/2023
+321;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;16/06/2023;19/06/2023;29/06/2023;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;29/06/2023
+322;Rey;"0742332157";rey@hotmail.com;23, Rue du Général de Gaulle;69360;Solaize;16/06/2023;21/06/2023;29/06/2023;Vallée;"0620818268";9, Avenue de Marseille;69130;Écully;29/06/2023
+323;Vallée;"0620818268";vallée@protonmail.com;9, Avenue de Marseille;69130;Écully;16/06/2023;28/06/2023;29/06/2023;Vallée;"0620818268";9, Avenue de Marseille;69130;Écully;29/06/2023
+324;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;19/06/2023;21/06/2023;28/06/2023;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;29/06/2023
+325;Royer;"0725836057";royer@laposte.net;30, Rue Saint-Jean;69360;Solaize;19/06/2023;22/06/2023;23/06/2023;Royer;"0725836057";30, Rue Saint-Jean;69360;Solaize;28/06/2023
+326;Langlois;"0745199639";langlois@sfr.fr;46, Rue des Nuages;69380;Lissieu;19/06/2023;22/06/2023;27/06/2023;Langlois;"0745199639";46, Rue des Nuages;69380;Lissieu;29/06/2023
+327;Lemoine;"0715303722";lemoine@bbox.fr;16, Rue de la Solidarité;69500;Bron;19/06/2023;26/06/2023;29/06/2023;Renard;"0790893058";40, Avenue de Wagram;69009;Lyon 9eme;29/06/2023
+328;Renard;"0790893058";renard@icloud.com;40, Avenue de Wagram;69009;Lyon 9eme;20/06/2023;21/06/2023;29/06/2023;Renard;"0790893058";40, Avenue de Wagram;69009;Lyon 9eme;29/06/2023
+329;Restaurant Saveurs Italiennes;"0615865995";saveurs_italiennes@sfr.fr;25, Rue de la Liberté;69007;Lyon 7eme;20/06/2023;28/06/2023;29/06/2023;;"";;;;
+330;Laurent;"0795980616";laurent@orange.fr;20, Rue des Bois;69130;Écully;20/06/2023;28/06/2023;29/06/2023;Laurent;"0795980616";20, Rue des Bois;69130;Écully;29/06/2023
+331;Roussel;"0612584833";roussel@free.fr;36, Rue de l'Industrie;69680;Chassieu;21/06/2023;26/06/2023;29/06/2023;Roussel;"0612584833";36, Rue de l'Industrie;69680;Chassieu;29/06/2023
+332;Boutin;"0641072522";boutin@orange.fr;24, Rue des Déportés;69190;Saint-Fons;21/06/2023;28/06/2023;29/06/2023;Brochet;"0768399605";18, Avenue de Wagram;69680;Chassieu;29/06/2023
+333;Rogers;"0642236192";rogers@orange.fr;27, Boulevard des Poilus;69380;Lissieu;22/06/2023;26/06/2023;29/06/2023;Rogers;"0642236192";27, Boulevard des Poilus;69380;Lissieu;29/06/2023
+334;Restaurant Esprit du Sud;"0620605888";esprit_du_sud@laposte.net;9, Rue des Merles;69230;Saint-Genis-Laval;22/06/2023;28/06/2023;29/06/2023;;"";;;;
+335;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;22/06/2023;28/06/2023;29/06/2023;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;29/06/2023
+336;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;22/06/2023;28/06/2023;29/06/2023;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;29/06/2023
+337;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;22/06/2023;28/06/2023;29/06/2023;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;29/06/2023
+338;Rousseau;"0662474575";rousseau@yahoo.com;43, Avenue de Rennes;69003;Lyon 3eme;23/06/2023;23/06/2023;29/06/2023;;"";;;;
+339;Dehousse;"0691450450";dehousse@orange.fr;14, Rue Victor Hugo;69009;Lyon 9eme;23/06/2023;26/06/2023;28/06/2023;Bois;"0729172337";13, Rue de la Commune;69260;Charbonnières-les-Bains;29/06/2023
+340;Rogers;"0642236192";rogers@orange.fr;27, Boulevard des Poilus;69380;Lissieu;23/06/2023;28/06/2023;29/06/2023;Rogers;"0642236192";27, Boulevard des Poilus;69380;Lissieu;29/06/2023
+341;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;23/06/2023;28/06/2023;29/06/2023;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;29/06/2023
+342;Boyer;"0675016227";boyer@sfr.fr;3, Boulevard Victor Hugo;69130;Écully;26/06/2023;28/06/2023;29/06/2023;Serrano;"0746767520";5, Rue de la Concorde;69200;Vénissieux;29/06/2023
+343;Guerin;"0756352637";guerin@free.fr;27, Avenue de Lille;69800;Saint-Priest;27/06/2023;27/06/2023;29/06/2023;;"";;;;
+344;Restaurant Cuisine Ancienne;"0674460059";cuisine_ancienne@protonmail.com;49, Rue du Soleil;69800;Saint-Priest;27/06/2023;28/06/2023;29/06/2023;;"";;;;
+345;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;27/06/2023;28/06/2023;29/06/2023;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;29/06/2023
+346;Rochet;"0669381286";rochet@free.fr;13, Boulevard du Maréchal Pétain;69390;Vernaison;27/06/2023;28/06/2023;29/06/2023;Martinez;"0676324532";49, Rue Saint-Michel;69008;Lyon 8eme;29/06/2023
+347;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;27/06/2023;28/06/2023;29/06/2023;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;29/06/2023
+348;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;02/09/2024;02/09/2024;16/09/2024;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;19/09/2024
+349;Vallée;"0620818268";vallée@protonmail.com;9, Avenue de Marseille;69130;Écully;02/09/2024;03/09/2024;12/09/2024;;"";;;;
+350;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;03/09/2024;04/09/2024;18/09/2024;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;23/09/2024
+351;Dufresne;"0641178956";dufresne@icloud.com;30, Rue Saint-Augustin;69390;Vernaison;03/09/2024;06/09/2024;12/09/2024;Dufresne;"0641178956";30, Rue Saint-Augustin;69390;Vernaison;12/09/2024
+352;Clerc;"0625973429";clerc@free.fr;17, Avenue de Clermont;69160;Tassin-la-Demi-Lune;03/09/2024;12/09/2024;17/09/2024;;"";;;;
+353;Restaurant Comptoir du Terroir;"0616248133";comptoir_du_terroir@orange.fr;33, Rue Saint-François;69700;Givors;03/09/2024;13/09/2024;17/09/2024;;"";;;;
+354;Brun;"0612871619";brun@gmail.com;28, Rue des Artisans;69760;Limonest;03/09/2024;13/09/2024;19/09/2024;Gautier;"0687778853";10, Rue Sainte-Catherine;69003;Lyon 3eme;20/09/2024
+355;Aubry;"0755210517";aubry@orange.fr;28, Avenue de Saxe;69320;Feyzin;04/09/2024;05/09/2024;16/09/2024;Aubry;"0755210517";28, Avenue de Saxe;69320;Feyzin;18/09/2024
+356;Roux;"0650504324";roux@laposte.net;49, Rue des Hirondelles;69003;Lyon 3eme;04/09/2024;18/09/2024;23/09/2024;Dupont;"0644642517";4, Avenue du Président Kennedy;69320;Feyzin;25/09/2024
+357;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;06/09/2024;11/09/2024;16/09/2024;Boutique Comptoir de Mode;"0660162941";36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;17/09/2024
+358;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;06/09/2024;12/09/2024;18/09/2024;;"";;;;
+359;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;06/09/2024;17/09/2024;23/09/2024;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;25/09/2024
+360;Dehousse;"0691450450";dehousse@orange.fr;14, Rue Victor Hugo;69009;Lyon 9eme;09/09/2024;13/09/2024;26/09/2024;Dehousse;"0691450450";14, Rue Victor Hugo;69009;Lyon 9eme;30/09/2024
+361;Schneider;"0668040251";schneider@gmail.com;23, Rue des Soldats;69800;Saint-Priest;09/09/2024;20/09/2024;03/10/2024;Schneider;"0668040251";23, Rue des Soldats;69800;Saint-Priest;03/10/2024
+362;Durand;"0796145775";durand@free.fr;37, Rue Saint-Denis;69160;Tassin-la-Demi-Lune;10/09/2024;19/09/2024;27/09/2024;Durand;"0796145775";37, Rue Saint-Denis;69160;Tassin-la-Demi-Lune;01/10/2024
+363;Blanc;"0692609392";blanc@gmail.com;10, Rue des Coquelicots;69100;Villeurbanne;11/09/2024;17/09/2024;20/09/2024;Blanc;"0692609392";10, Rue des Coquelicots;69100;Villeurbanne;25/09/2024
+364;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;11/09/2024;25/09/2024;27/09/2024;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;01/10/2024
+365;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;11/09/2024;25/09/2024;01/10/2024;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;04/10/2024
+366;Boutique Fabrique de Rêves;"0648624826";fabrique_de_rêves@bbox.fr;48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;12/09/2024;18/09/2024;27/09/2024;;"";;;;
+367;Brochet;"0768399605";brochet@sfr.fr;18, Avenue de Wagram;69680;Chassieu;17/09/2024;17/09/2024;18/09/2024;Boutin;"0641072522";24, Rue des Déportés;69190;Saint-Fons;20/09/2024
+368;Marchand;"0766682828";marchand@outlook.com;33, Boulevard des Belges;69540;Irigny;17/09/2024;24/09/2024;08/10/2024;Marchand;"0766682828";33, Boulevard des Belges;69540;Irigny;09/10/2024
+369;Gauthier;"0696977450";gauthier@protonmail.com;48, Rue des Lilas;69007;Lyon 7eme;17/09/2024;30/09/2024;04/10/2024;Barbot;"0693879448";11, Avenue de Paris;69500;Bron;04/10/2024
+370;Michel;"0622833179";michel@orange.fr;27, Rue des Écoles;69410;Champagne-au-Mont-d'Or;19/09/2024;01/10/2024;07/10/2024;;"";;;;
+371;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;20/09/2024;30/09/2024;14/10/2024;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;17/10/2024
+372;Barbot;"0693879448";barbot@protonmail.com;11, Avenue de Paris;69500;Bron;24/09/2024;02/10/2024;09/10/2024;Barbot;"0693879448";11, Avenue de Paris;69500;Bron;14/10/2024
+373;Mathieu;"0729520448";mathieu@yahoo.com;4, Boulevard du Maréchal Pétain;69730;Genay;24/09/2024;07/10/2024;21/10/2024;Boutin;"0641072522";24, Rue des Déportés;69190;Saint-Fons;24/10/2024
+374;Olivier;"0652790453";olivier@sfr.fr;27, Rue Sainte-Catherine;69570;Dardilly;25/09/2024;08/10/2024;15/10/2024;Olivier;"0652790453";27, Rue Sainte-Catherine;69570;Dardilly;17/10/2024
+375;Thibault;"0736092438";thibault@protonmail.com;28, Boulevard des Déportés;69260;Charbonnières-les-Bains;27/09/2024;07/10/2024;10/10/2024;Thibault;"0736092438";28, Boulevard des Déportés;69260;Charbonnières-les-Bains;10/10/2024
+376;Restaurant Table Enchantée;"0720276574";table_enchantée@outlook.com;2, Avenue du Général Leclerc;69410;Champagne-au-Mont-d'Or;30/09/2024;01/10/2024;08/10/2024;;"";;;;
+377;Lemoine;"0715303722";lemoine@bbox.fr;16, Rue de la Solidarité;69500;Bron;30/09/2024;07/10/2024;08/10/2024;Chanteux;"0653511894";9, Boulevard du Maréchal Juin;69700;Givors;08/10/2024
+378;Rivière;"0672516067";rivière@orange.fr;10, Avenue de Dijon;69500;Bron;01/10/2024;07/10/2024;15/10/2024;Martin;"0635242367";33, Rue des Instituteurs;69570;Dardilly;17/10/2024
+379;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;01/10/2024;11/10/2024;25/10/2024;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;30/10/2024
+380;François;"0658732580";françois@gmail.com;49, Rue Saint-Sulpice;69780;Mions;02/10/2024;10/10/2024;16/10/2024;Dufresne;"0641178956";30, Rue Saint-Augustin;69390;Vernaison;17/10/2024
+381;Duval;"0659520096";duval@free.fr;40, Rue des Pâquerettes;69410;Champagne-au-Mont-d'Or;04/10/2024;16/10/2024;30/10/2024;Sanchez;"0795748511";43, Boulevard des Gaulois;69100;Villeurbanne;30/10/2024
+382;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;04/10/2024;17/10/2024;22/10/2024;;"";;;;
+383;Restaurant Jardin des Délices;"0716141429";jardin_des_délices@hotmail.com;45, Avenue du Président Kennedy;69003;Lyon 3eme;04/10/2024;18/10/2024;28/10/2024;;"";;;;
+384;Schneider;"0668040251";schneider@gmail.com;23, Rue des Soldats;69800;Saint-Priest;10/10/2024;22/10/2024;23/10/2024;Thomson;"0642260931";19, Rue des Héros;69340;Francheville;25/10/2024
+385;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;10/10/2024;24/10/2024;07/11/2024;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;13/11/2024
+386;Guerin;"0756352637";guerin@free.fr;27, Avenue de Lille;69800;Saint-Priest;15/10/2024;21/10/2024;28/10/2024;Benoit;"0732532085";14, Rue Jean Jaurès;69200;Vénissieux;30/10/2024
+387;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;16/10/2024;18/10/2024;31/10/2024;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;31/10/2024
+388;Tanguy;"0636010054";tanguy@bbox.fr;47, Rue des Étoiles;69680;Chassieu;16/10/2024;21/10/2024;24/10/2024;Castel;"0654645684";35, Rue Saint-Victor;69650;Saint-Germain-au-Mont-d'Or;25/10/2024
+389;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;16/10/2024;22/10/2024;31/10/2024;Boutique Coin Précieux;"0785431549";3, Rue des Tilleuls;69200;Vénissieux;31/10/2024
+390;Petit;"0688609527";petit@protonmail.com;19, Rue des Nuages;69680;Chassieu;16/10/2024;23/10/2024;05/11/2024;Courtois;"0794777965";36, Boulevard des Pyrénées;69200;Vénissieux;06/11/2024
+391;Guilbert;"0619409883";guilbert@hotmail.com;14, Rue de la Lune;69190;Saint-Fons;17/10/2024;28/10/2024;07/11/2024;Baron;"0626079280";34, Boulevard de la République;69700;Givors;08/11/2024
+392;Richard;"0635337022";richard@orange.fr;4, Rue des Agriculteurs;69260;Charbonnières-les-Bains;18/10/2024;31/10/2024;13/11/2024;Richard;"0635337022";4, Rue des Agriculteurs;69260;Charbonnières-les-Bains;18/11/2024
+393;Restaurant Cuisine Ancienne;"0674460059";cuisine_ancienne@protonmail.com;49, Rue du Soleil;69800;Saint-Priest;21/10/2024;25/10/2024;30/10/2024;;"";;;;
+394;Restaurant Gourmet Voyageur;"0759379292";gourmet_voyageur@sfr.fr;7, Rue des Chênes;69100;Villeurbanne;21/10/2024;28/10/2024;31/10/2024;;"";;;;
+395;Rousseau;"0662474575";rousseau@yahoo.com;43, Avenue de Rennes;69003;Lyon 3eme;23/10/2024;07/11/2024;13/11/2024;Bois;"0729172337";13, Rue de la Commune;69260;Charbonnières-les-Bains;18/11/2024
+396;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;24/10/2024;25/10/2024;12/11/2024;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;12/11/2024
+397;Boutique Comptoir de Mode;"0660162941";comptoir_de_mode@gmail.com;36, Rue des Pompiers;69650;Saint-Germain-au-Mont-d'Or;24/10/2024;30/10/2024;14/11/2024;;"";;;;
+398;Gautier;"0687778853";gautier@outlook.com;10, Rue Sainte-Catherine;69003;Lyon 3eme;24/10/2024;04/11/2024;08/11/2024;Gautier;"0687778853";10, Rue Sainte-Catherine;69003;Lyon 3eme;13/11/2024
+399;Restaurant Mets Épicuriens;"0734206304";mets_épicuriens@yahoo.com;28, Rue Saint-Paul;69500;Bron;25/10/2024;29/10/2024;14/11/2024;;"";;;;
+400;Thomson;"0642260931";thomson@hotmail.com;19, Rue des Héros;69340;Francheville;28/10/2024;30/10/2024;08/11/2024;Thomson;"0642260931";19, Rue des Héros;69340;Francheville;08/11/2024
+401;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;28/10/2024;08/11/2024;18/11/2024;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;21/11/2024
+402;Restaurant Artisan des Saveurs;"0694021431";artisan_des_saveurs@icloud.com;33, Rue Sainte-Catherine;69700;Givors;29/10/2024;31/10/2024;05/11/2024;;"";;;;
+403;Olivier;"0652790453";olivier@sfr.fr;27, Rue Sainte-Catherine;69570;Dardilly;29/10/2024;07/11/2024;14/11/2024;Olivier;"0652790453";27, Rue Sainte-Catherine;69570;Dardilly;19/11/2024
+404;Guilbert;"0619409883";guilbert@hotmail.com;14, Rue de la Lune;69190;Saint-Fons;30/10/2024;04/11/2024;15/11/2024;Blanc;"0692609392";10, Rue des Coquelicots;69100;Villeurbanne;15/11/2024
+405;Garnier;"0790892437";garnier@free.fr;11, Boulevard des Ardennes;69360;Solaize;30/10/2024;13/11/2024;14/11/2024;Garnier;"0790892437";11, Boulevard des Ardennes;69360;Solaize;14/11/2024
+406;Guichard;"0773471827";guichard@free.fr;18, Boulevard de l'Yser;69500;Bron;30/10/2024;15/11/2024;29/11/2024;Benedetti;"0781632325";32, Boulevard des Gaulois;69280;Marcy-l'Étoile;29/11/2024
+407;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;04/11/2024;06/11/2024;07/11/2024;;"";;;;
+408;Roussel;"0612584833";roussel@free.fr;36, Rue de l'Industrie;69680;Chassieu;04/11/2024;15/11/2024;26/11/2024;Roussel;"0612584833";36, Rue de l'Industrie;69680;Chassieu;27/11/2024
+409;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;05/11/2024;12/11/2024;20/11/2024;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;22/11/2024
+410;Restaurant Saveurs Italiennes;"0615865995";saveurs_italiennes@sfr.fr;25, Rue de la Liberté;69007;Lyon 7eme;05/11/2024;18/11/2024;20/11/2024;;"";;;;
+411;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;08/11/2024;14/11/2024;28/11/2024;;"";;;;
+412;Boutique Fabrique de Rêves;"0648624826";fabrique_de_rêves@bbox.fr;48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;08/11/2024;21/11/2024;29/11/2024;Boutique Fabrique de Rêves;"0648624826";48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;29/11/2024
+413;Bernard;"0798767626";bernard@icloud.com;8, Avenue de Lyon;69250;Neuville-sur-Saône;12/11/2024;19/11/2024;22/11/2024;Guillemette;"0650129632";1, Rue des Cigognes;69410;Champagne-au-Mont-d'Or;27/11/2024
+414;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;13/11/2024;14/11/2024;15/11/2024;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;20/11/2024
+415;Lefevre;"0749019326";lefevre@laposte.net;42, Rue de la Justice;69120;Vaulx-en-Velin;14/11/2024;;;;"";;;;
+416;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;14/11/2024;26/11/2024;29/11/2024;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;29/11/2024
+417;Roux;"0650504324";roux@laposte.net;49, Rue des Hirondelles;69003;Lyon 3eme;15/11/2024;28/11/2024;29/11/2024;Serrano;"0746767520";5, Rue de la Concorde;69200;Vénissieux;29/11/2024
+418;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;19/11/2024;22/11/2024;25/11/2024;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;28/11/2024
+419;Restaurant Oasis Gourmande;"0747796941";oasis_gourmande@protonmail.com;46, Rue des Acacias;69130;Écully;19/11/2024;25/11/2024;29/11/2024;;"";;;;
+420;Boutique Coin Précieux;"0785431549";coin_précieux@protonmail.com;3, Rue des Tilleuls;69200;Vénissieux;19/11/2024;27/11/2024;29/11/2024;;"";;;;
+421;Sanchez;"0795748511";sanchez@bbox.fr;43, Boulevard des Gaulois;69100;Villeurbanne;20/11/2024;28/11/2024;29/11/2024;Sanchez;"0795748511";43, Boulevard des Gaulois;69100;Villeurbanne;29/11/2024
+422;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;22/11/2024;28/11/2024;29/11/2024;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;29/11/2024
+423;Moreau;"0626191708";moreau@outlook.com;37, Boulevard des Anglais;69330;Meyzieu;22/11/2024;28/11/2024;29/11/2024;Gilbert;"0723974406";25, Rue Sainte-Marie;69160;Tassin-la-Demi-Lune;29/11/2024
+424;Barbot;"0693879448";barbot@protonmail.com;11, Avenue de Paris;69500;Bron;25/11/2024;28/11/2024;29/11/2024;;"";;;;
+425;Vidal;"0752001737";vidal@laposte.net;48, Rue de la Fraternité;69100;Villeurbanne;25/11/2024;28/11/2024;29/11/2024;Michaud;"0636732048";47, Avenue de Wagram;69780;Mions;29/11/2024
+426;Aubry;"0755210517";aubry@orange.fr;28, Avenue de Saxe;69320;Feyzin;25/11/2024;28/11/2024;29/11/2024;Aubry;"0755210517";28, Avenue de Saxe;69320;Feyzin;29/11/2024
+427;Martinez;"0676324532";martinez@icloud.com;49, Rue Saint-Michel;69008;Lyon 8eme;02/06/2025;06/06/2025;19/06/2025;;"";;;;
+428;Guillemette;"0650129632";guillemette@laposte.net;1, Rue des Cigognes;69410;Champagne-au-Mont-d'Or;02/06/2025;13/06/2025;19/06/2025;Meyer;"0610953253";10, Avenue de Paris;69540;Irigny;24/06/2025
+429;Vidal;"0752001737";vidal@laposte.net;48, Rue de la Fraternité;69100;Villeurbanne;03/06/2025;05/06/2025;20/06/2025;Bernard;"0798767626";8, Avenue de Lyon;69250;Neuville-sur-Saône;25/06/2025
+430;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;03/06/2025;16/06/2025;18/06/2025;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;19/06/2025
+431;Restaurant Cuisine Ancienne;"0674460059";cuisine_ancienne@protonmail.com;49, Rue du Soleil;69800;Saint-Priest;04/06/2025;18/06/2025;24/06/2025;;"";;;;
+432;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;05/06/2025;06/06/2025;19/06/2025;;"";;;;
+433;Deschamps;"0696182788";deschamps@laposte.net;10, Rue des Coquelicots;69004;Lyon 4eme;06/06/2025;13/06/2025;18/06/2025;Rivière;"0672516067";10, Avenue de Dijon;69500;Bron;19/06/2025
+434;Boutique Esprit Bohème;"0719312161";esprit_bohème@orange.fr;30, Avenue de Lyon;69007;Lyon 7eme;10/06/2025;11/06/2025;13/06/2025;Boutique Esprit Bohème;"0719312161";30, Avenue de Lyon;69007;Lyon 7eme;17/06/2025
+435;Courtois;"0794777965";courtois@outlook.com;36, Boulevard des Pyrénées;69200;Vénissieux;10/06/2025;20/06/2025;23/06/2025;Rogers;"0642236192";27, Boulevard des Poilus;69380;Lissieu;25/06/2025
+436;Castel;"0654645684";castel@yahoo.com;35, Rue Saint-Victor;69650;Saint-Germain-au-Mont-d'Or;10/06/2025;20/06/2025;25/06/2025;Dehousse;"0691450450";14, Rue Victor Hugo;69009;Lyon 9eme;30/06/2025
+437;Robert;"0774537467";robert@outlook.com;38, Avenue de Clermont;69200;Vénissieux;10/06/2025;23/06/2025;26/06/2025;Rivière;"0672516067";10, Avenue de Dijon;69500;Bron;01/07/2025
+438;Boutique Fabrique de Rêves;"0648624826";fabrique_de_rêves@bbox.fr;48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;10/06/2025;24/06/2025;07/07/2025;Boutique Fabrique de Rêves;"0648624826";48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;10/07/2025
+439;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;11/06/2025;11/06/2025;24/06/2025;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;24/06/2025
+440;Gauthier;"0696977450";gauthier@protonmail.com;48, Rue des Lilas;69007;Lyon 7eme;12/06/2025;12/06/2025;18/06/2025;Renault;"0785024707";48, Avenue de Clermont;69890;La Tour-de-Salvagny;18/06/2025
+441;Mottet;"0672745223";mottet@yahoo.com;41, Avenue du Maréchal Foch;69006;Lyon 6eme;12/06/2025;19/06/2025;02/07/2025;Aubry;"0755210517";28, Avenue de Saxe;69320;Feyzin;04/07/2025
+442;Masson;"0641892925";masson@hotmail.com;48, Rue Saint-Maurice;69008;Lyon 8eme;13/06/2025;27/06/2025;09/07/2025;Montel;"0624769746";37, Rue des Tilleuls;69800;Saint-Priest;10/07/2025
+443;Moreau;"0626191708";moreau@outlook.com;37, Boulevard des Anglais;69330;Meyzieu;16/06/2025;17/06/2025;01/07/2025;Moreau;"0626191708";37, Boulevard des Anglais;69330;Meyzieu;01/07/2025
+444;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;16/06/2025;24/06/2025;04/07/2025;Boutique Tendance et Cie;"0766092349";18, Rue de l'Industrie;69130;Écully;07/07/2025
+445;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;16/06/2025;26/06/2025;09/07/2025;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;09/07/2025
+446;Leclerc;"0610632417";leclerc@laposte.net;47, Rue des Coquelicots;69005;Lyon 5eme;16/06/2025;30/06/2025;04/07/2025;Leclerc;"0610632417";47, Rue des Coquelicots;69005;Lyon 5eme;09/07/2025
+447;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;16/06/2025;30/06/2025;09/07/2025;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;15/07/2025
+448;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;17/06/2025;23/06/2025;25/06/2025;;"";;;;
+449;Chanteux;"0653511894";chanteux@orange.fr;9, Boulevard du Maréchal Juin;69700;Givors;17/06/2025;24/06/2025;25/06/2025;;"";;;;
+450;Lucas;"0692075293";lucas@sfr.fr;48, Avenue de Marseille;69150;Décines-Charpieu;18/06/2025;26/06/2025;10/07/2025;Lucas;"0692075293";48, Avenue de Marseille;69150;Décines-Charpieu;16/07/2025
+451;David;"0677688417";david@protonmail.com;42, Rue des Tilleuls;69390;Vernaison;19/06/2025;24/06/2025;27/06/2025;David;"0677688417";42, Rue des Tilleuls;69390;Vernaison;01/07/2025
+452;Bouvier;"0673496436";bouvier@gmail.com;31, Rue Saint-Martin;69330;Meyzieu;20/06/2025;20/06/2025;01/07/2025;Bouvier;"0673496436";31, Rue Saint-Martin;69330;Meyzieu;04/07/2025
+453;Leclerc;"0610632417";leclerc@laposte.net;47, Rue des Coquelicots;69005;Lyon 5eme;20/06/2025;25/06/2025;27/06/2025;Leclerc;"0610632417";47, Rue des Coquelicots;69005;Lyon 5eme;02/07/2025
+454;Boutique Perle Rare;"0668612082";perle_rare@gmail.com;20, Rue Saint-Louis;69890;La Tour-de-Salvagny;23/06/2025;07/07/2025;21/07/2025;Boutique Perle Rare;"0668612082";20, Rue Saint-Louis;69890;La Tour-de-Salvagny;22/07/2025
+455;Michel;"0622833179";michel@orange.fr;27, Rue des Écoles;69410;Champagne-au-Mont-d'Or;24/06/2025;26/06/2025;30/06/2025;Michel;"0622833179";27, Rue des Écoles;69410;Champagne-au-Mont-d'Or;30/06/2025
+456;Rivière;"0672516067";rivière@orange.fr;10, Avenue de Dijon;69500;Bron;24/06/2025;04/07/2025;11/07/2025;Rivière;"0672516067";10, Avenue de Dijon;69500;Bron;15/07/2025
+457;David;"0677688417";david@protonmail.com;42, Rue des Tilleuls;69390;Vernaison;24/06/2025;04/07/2025;15/07/2025;Meyer;"0610953253";10, Avenue de Paris;69540;Irigny;17/07/2025
+458;Restaurant Oasis Gourmande;"0747796941";oasis_gourmande@protonmail.com;46, Rue des Acacias;69130;Écully;25/06/2025;25/06/2025;01/07/2025;;"";;;;
+459;Sanchez;"0795748511";sanchez@bbox.fr;43, Boulevard des Gaulois;69100;Villeurbanne;25/06/2025;03/07/2025;10/07/2025;Gagnon;"0732683300";27, Rue Saint-Joseph;69004;Lyon 4eme;15/07/2025
+460;Restaurant Oasis Gourmande;"0747796941";oasis_gourmande@protonmail.com;46, Rue des Acacias;69130;Écully;25/06/2025;03/07/2025;16/07/2025;;"";;;;
+461;Lemoine;"0715303722";lemoine@bbox.fr;16, Rue de la Solidarité;69500;Bron;27/06/2025;03/07/2025;04/07/2025;Laurent;"0795980616";20, Rue des Bois;69130;Écully;08/07/2025
+462;Lucas;"0692075293";lucas@sfr.fr;48, Avenue de Marseille;69150;Décines-Charpieu;30/06/2025;01/07/2025;03/07/2025;Simon;"0785242019";1, Rue de la Gare;69110;Sainte-Foy-lès-Lyon;04/07/2025
+463;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;30/06/2025;09/07/2025;11/07/2025;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;17/07/2025
+464;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;01/07/2025;01/07/2025;11/07/2025;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;17/07/2025
+465;Boutique Tendance et Cie;"0766092349";tendance_et_cie@orange.fr;18, Rue de l'Industrie;69130;Écully;01/07/2025;07/07/2025;10/07/2025;;"";;;;
+466;Lucas;"0692075293";lucas@sfr.fr;48, Avenue de Marseille;69150;Décines-Charpieu;01/07/2025;08/07/2025;21/07/2025;Lucas;"0692075293";48, Avenue de Marseille;69150;Décines-Charpieu;22/07/2025
+467;Boutique Fabrique de Rêves;"0648624826";fabrique_de_rêves@bbox.fr;48, Avenue du Président Kennedy;69410;Champagne-au-Mont-d'Or;02/07/2025;11/07/2025;22/07/2025;;"";;;;
+468;Moulin;"0676624893";moulin@yahoo.com;27, Rue du Port;69008;Lyon 8eme;03/07/2025;16/07/2025;23/07/2025;Hernandez;"0630992042";38, Rue des Martyrs;69450;Saint-Cyr-au-Mont-d'Or;23/07/2025
+469;Boulanger;"0722016906";boulanger@gmail.com;10, Rue Saint-Nicolas;69290;Craponne;04/07/2025;11/07/2025;18/07/2025;Boulanger;"0722016906";10, Rue Saint-Nicolas;69290;Craponne;18/07/2025
+470;Henry;"0688084294";henry@bbox.fr;37, Boulevard de Verdun;69660;Collonges-au-Mont-d'Or;04/07/2025;18/07/2025;23/07/2025;Lucas;"0692075293";48, Avenue de Marseille;69150;Décines-Charpieu;28/07/2025
+471;Henry;"0688084294";henry@bbox.fr;37, Boulevard de Verdun;69660;Collonges-au-Mont-d'Or;07/07/2025;07/07/2025;18/07/2025;;"";;;;
+472;Fournier;"0732561177";fournier@gmail.com;35, Rue Saint-Sulpice;69310;Oullins-Pierre-Bénite;07/07/2025;15/07/2025;24/07/2025;Moreau;"0626191708";37, Boulevard des Anglais;69330;Meyzieu;24/07/2025
+473;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;08/07/2025;10/07/2025;11/07/2025;Boutique Instant Précieux;"0613845064";48, Rue du Puits;69008;Lyon 8eme;15/07/2025
+474;Guichard;"0773471827";guichard@free.fr;18, Boulevard de l'Yser;69500;Bron;08/07/2025;17/07/2025;21/07/2025;Boyer;"0675016227";3, Boulevard Victor Hugo;69130;Écully;24/07/2025
+475;Boutique Éclat et Élégance;"0735456380";éclat_et_élégance@gmail.com;49, Rue du Marché;69760;Limonest;09/07/2025;17/07/2025;23/07/2025;Boutique Éclat et Élégance;"0735456380";49, Rue du Marché;69760;Limonest;25/07/2025
+476;Dupont;"0644642517";dupont@sfr.fr;4, Avenue du Président Kennedy;69320;Feyzin;10/07/2025;10/07/2025;22/07/2025;Boutin;"0641072522";24, Rue des Déportés;69190;Saint-Fons;22/07/2025
+477;Serrano;"0746767520";serrano@gmail.com;5, Rue de la Concorde;69200;Vénissieux;10/07/2025;16/07/2025;21/07/2025;Vidal;"0752001737";48, Rue de la Fraternité;69100;Villeurbanne;24/07/2025
+478;Boutique Atelier de Luxe;"0665727410";atelier_de_luxe@bbox.fr;11, Boulevard Carnot;69003;Lyon 3eme;10/07/2025;16/07/2025;28/07/2025;Boutique Atelier de Luxe;"0665727410";11, Boulevard Carnot;69003;Lyon 3eme;28/07/2025
+479;Gagnon;"0732683300";gagnon@outlook.com;27, Rue Saint-Joseph;69004;Lyon 4eme;10/07/2025;21/07/2025;25/07/2025;Thomson;"0642260931";19, Rue des Héros;69340;Francheville;25/07/2025
+480;Restaurant Taverne du Palais;"0741911123";taverne_du_palais@sfr.fr;42, Avenue de la Motte-Picquet;69100;Villeurbanne;10/07/2025;22/07/2025;31/07/2025;;"";;;;
+481;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;15/07/2025;16/07/2025;18/07/2025;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;22/07/2025
+482;Deleuze;"0637130330";deleuze@icloud.com;47, Avenue de la Division Leclerc;69280;Marcy-l'Étoile;15/07/2025;17/07/2025;25/07/2025;;"";;;;
+483;Dehousse;"0691450450";dehousse@orange.fr;14, Rue Victor Hugo;69009;Lyon 9eme;16/07/2025;25/07/2025;31/07/2025;Gros;"0730578978";28, Rue des Agriculteurs;69110;Sainte-Foy-lès-Lyon;31/07/2025
+484;Vasseur;"0639070158";vasseur@orange.fr;27, Boulevard du Maréchal Pétain;69380;Lissieu;16/07/2025;28/07/2025;29/07/2025;;"";;;;
+485;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;18/07/2025;30/07/2025;31/07/2025;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;31/07/2025
+486;Blanchard;"0668920585";blanchard@gmail.com;23, Avenue de Friedland;69006;Lyon 6eme;21/07/2025;23/07/2025;25/07/2025;Blanchard;"0668920585";23, Avenue de Friedland;69006;Lyon 6eme;25/07/2025
+487;Restaurant Mets Épicuriens;"0734206304";mets_épicuriens@yahoo.com;28, Rue Saint-Paul;69500;Bron;23/07/2025;23/07/2025;25/07/2025;;"";;;;
+488;Blanc;"0692609392";blanc@gmail.com;10, Rue des Coquelicots;69100;Villeurbanne;23/07/2025;28/07/2025;31/07/2025;Breton;"0681031092";31, Boulevard de la Somme;69001;Lyon 1er;31/07/2025
+489;Restaurant Taverne du Palais;"0741911123";taverne_du_palais@sfr.fr;42, Avenue de la Motte-Picquet;69100;Villeurbanne;23/07/2025;30/07/2025;31/07/2025;;"";;;;
+490;Boutique Parfum Secret;"0662111918";parfum_secret@orange.fr;47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;23/07/2025;30/07/2025;31/07/2025;Boutique Parfum Secret;"0662111918";47, Rue Saint-Marcel;69890;La Tour-de-Salvagny;31/07/2025
+491;Benoit;"0732532085";benoit@orange.fr;14, Rue Jean Jaurès;69200;Vénissieux;24/07/2025;25/07/2025;31/07/2025;Benoit;"0732532085";14, Rue Jean Jaurès;69200;Vénissieux;31/07/2025
+492;Brochet;"0768399605";brochet@sfr.fr;18, Avenue de Wagram;69680;Chassieu;24/07/2025;28/07/2025;31/07/2025;Brochet;"0768399605";18, Avenue de Wagram;69680;Chassieu;31/07/2025
+493;Simon;"0785242019";simon@sfr.fr;1, Rue de la Gare;69110;Sainte-Foy-lès-Lyon;24/07/2025;30/07/2025;31/07/2025;Simon;"0785242019";1, Rue de la Gare;69110;Sainte-Foy-lès-Lyon;31/07/2025
+494;Boutique Instant Précieux;"0613845064";instant_précieux@protonmail.com;48, Rue du Puits;69008;Lyon 8eme;25/07/2025;30/07/2025;31/07/2025;;"";;;;
+495;Boutique Bazar et Création;"0759759346";bazar_et_création@outlook.com;36, Rue des Martyrs;69340;Francheville;25/07/2025;30/07/2025;31/07/2025;Boutique Bazar et Création;"0759759346";36, Rue des Martyrs;69340;Francheville;31/07/2025
+496;Mathieu;"0729520448";mathieu@yahoo.com;4, Boulevard du Maréchal Pétain;69730;Genay;28/07/2025;28/07/2025;30/07/2025;Guerin;"0756352637";27, Avenue de Lille;69800;Saint-Priest;31/07/2025
+497;Thomas;"0771670823";thomas@bbox.fr;26, Rue Saint-Marcel;69250;Neuville-sur-Saône;28/07/2025;28/07/2025;31/07/2025;Thomas;"0771670823";26, Rue Saint-Marcel;69250;Neuville-sur-Saône;31/07/2025
+498;Boutique Magasin Secret;"0755521343";magasin_secret@outlook.com;9, Boulevard des Alpes;69350;La Mulatière;28/07/2025;30/07/2025;31/07/2025;Boutique Magasin Secret;"0755521343";9, Boulevard des Alpes;69350;La Mulatière;31/07/2025
+499;Brochet;"0768399605";brochet@sfr.fr;18, Avenue de Wagram;69680;Chassieu;29/07/2025;30/07/2025;31/07/2025;Brochet;"0768399605";18, Avenue de Wagram;69680;Chassieu;31/07/2025
+500;Marchand;"0766682828";marchand@outlook.com;33, Boulevard des Belges;69540;Irigny;29/07/2025;30/07/2025;31/07/2025;Marchand;"0766682828";33, Boulevard des Belges;69540;Irigny;31/07/2025

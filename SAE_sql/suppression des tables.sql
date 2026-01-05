@@ -1,0 +1,10 @@
+drop table achat;
+drop table possède;
+drop table est_composé_de;
+drop table Composition;
+drop table Commande;
+drop table Destination;
+drop table Grossiste;
+drop table Livraison;
+drop table Fleur;
+drop table Client_;
